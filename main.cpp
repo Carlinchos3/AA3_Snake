@@ -2,5 +2,7 @@
 
 void main()
 {
-	tablero();
+	tablero mitablero;
+	
+	mitablero.crearTablero();
 }
